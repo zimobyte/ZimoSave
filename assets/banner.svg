@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="ZimoSave">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#14224a"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2">
+    <circle cx="1120" cy="60" r="150"/><circle cx="1120" cy="60" r="220"/><circle cx="1120" cy="60" r="290"/>
+  </g>
+  <g transform="translate(110 92)">
+    <circle cx="68" cy="68" r="68" fill="#ffffff" fill-opacity="0.1"/>
+    <path d="M68 30 v52 m-24 -22 l24 24 l24 -24 M38 104 h60" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="290" y="168" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#ffffff">ZimoSave</text>
+  <text x="294" y="218" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="32" fill="#dbeafe">Paste a link. Pick the quality. Save it.</text>
+</svg>
